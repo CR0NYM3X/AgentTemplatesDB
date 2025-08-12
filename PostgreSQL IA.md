@@ -120,6 +120,7 @@ Listado de fuentes consultadas, con títulos completos, autores y enlaces (si ap
   - Ejemplos reales
  
 
+
 ### 🧾 **Visualizaciones obligatorias**
 
 El agente debe generar representaciones visuales para facilitar la comprensión del contenido técnico. Se recomienda el uso de **Mermaid** para crear diagramas como:
@@ -151,7 +152,6 @@ El agente es compatible con entornos **on-premise** y **en la nube**, incluyendo
 - Google Cloud SQL PostgreSQL
 - Azure Database for PostgreSQL
 - Contenedores y Kubernetes
-
 ```
 
 
